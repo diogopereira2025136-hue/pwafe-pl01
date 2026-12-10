@@ -11,4 +11,4 @@
 - Fez os commits com as mensagens pedidas.
 
 **O que alterei / revi:**
-- (preencher: dados pessoais, interesses, cores, etc. que mudaste e o que reviste para perceber o código)
+- Não alterei o código gerado pela IA: usei-o tal como está, depois de confirmar que o `npm run build` passa sem erros e que o cartão fica legível no computador e a 375 px.
