@@ -25,14 +25,28 @@ function saudacao(hora: number): string {
 export default function App() {
   const hora = new Date().getHours();
   return (
-    <main>
-      <p>{saudacao(hora)}! Eu sou</p>
-      <h1>{perfil.nome}</h1>
-      <p>Curso: {perfil.curso}</p>
-      <p>Ano: {perfil.ano}.º</p>
-      <p>Cidade: {perfil.cidade}</p>
-      <p>Interesses: {perfil.interesses.join(', ')}</p>
-      <p>Para o ano estou no {perfil.ano + 1}.º ano.</p>
-    </main>
+    <div className="flex min-h-screen items-center justify-center bg-gray-100 p-4">
+      <main className="w-full max-w-2xl rounded-2xl bg-white p-8 text-center shadow-lg">
+        <div className="mx-auto mb-4 flex h-20 w-20 shrink-0 items-center justify-center rounded-full bg-sky-100 text-3xl font-bold text-sky-700">
+          {perfil.nome[0]}
+        </div>
+        <div>
+          <p className="text-sm text-gray-500">{saudacao(hora)}! Eu sou</p>
+          <h1 className="text-2xl font-bold text-gray-900">{perfil.nome}</h1>
+          <p className="text-gray-500">
+            {perfil.curso} · {perfil.ano}.º ano · {perfil.cidade}
+          </p>
+          <p className="mt-2 text-gray-600">Para o ano estou no {perfil.ano + 1}.º ano.</p>
+          <div className="mt-4 flex flex-wrap justify-center gap-2">
+            <span className="rounded-full bg-sky-100 px-3 py-1 text-sm font-semibold text-sky-700">{perfil.interesses[0]}</span>
+            <span className="rounded-full bg-sky-100 px-3 py-1 text-sm font-semibold text-sky-700">{perfil.interesses[1]}</span>
+            <span className="rounded-full bg-sky-100 px-3 py-1 text-sm font-semibold text-sky-700">{perfil.interesses[2]}</span>
+          </div>
+          <p className="mt-4 inline-block rounded-full bg-emerald-100 px-3 py-1 text-sm font-semibold text-emerald-700">
+            À procura de estágio
+          </p>
+        </div>
+      </main>
+    </div>
   );
 }
