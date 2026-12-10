@@ -36,3 +36,13 @@ Previsão: 3 erros. Resultado do build: 3 erros.
 ## git log --oneline
 
 ```
+e882aca PL01: registo de uso de IA
+c6a6aa2 PL01: respostas
+1b60ce9 PL01: extras (estágio condicional e modo escuro)
+aa9be16 PL01: cartão responsivo
+9b3f244 PL01: cartão de perfil
+6d81429 PL01: função saudacao
+edc4075 PL01: JSX e TypeScript
+49617b4 PL01: Tailwind CSS v4
+343fc0c PL01: projecto base
+```
