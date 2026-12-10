@@ -16,9 +16,17 @@ const perfil: Perfil = {
   procuraEstagio: true,
 };
 
+function saudacao(hora: number): string {
+  if (hora < 12) return 'Bom dia';
+  if (hora < 20) return 'Boa tarde';
+  return 'Boa noite';
+}
+
 export default function App() {
+  const hora = new Date().getHours();
   return (
     <main>
+      <p>{saudacao(hora)}! Eu sou</p>
       <h1>{perfil.nome}</h1>
       <p>Curso: {perfil.curso}</p>
       <p>Ano: {perfil.ano}.º</p>
