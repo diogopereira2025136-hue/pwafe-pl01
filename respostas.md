@@ -36,6 +36,8 @@ Previsão: 3 erros. Resultado do build: 3 erros.
 ## git log --oneline
 
 ```
+b44f1d6 PL01: AI_USAGE.md completo
+33c1e6e PL01: git log no respostas.md
 e882aca PL01: registo de uso de IA
 c6a6aa2 PL01: respostas
 1b60ce9 PL01: extras (estágio condicional e modo escuro)
